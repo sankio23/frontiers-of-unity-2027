@@ -36,6 +36,7 @@ Sul sito non ci sono il tracker, i nomi dei relatori invitati (nessuno è ancora
 - [ ] **Festa del 25 luglio** (*One World, One Home*, University of Birmingham): titolo e link vanno coordinati con il team locale (Pat Whitney, Marigia, Fabio Mazzeo).
 - [ ] **Grafica**: la palette è provvisoria. Il team di Birmingham potrebbe avere già un'identità visiva per la festa.
 - [ ] **Foto di Chiara Lubich (1977)** nell'apertura, in `assets/`: verificare diritti e credito fotografico (es. archivio Centro Chiara Lubich) e aggiungere la dicitura corretta al posto di "Chiara Lubich, 1977".
+- [ ] **Loghi**: Sophia è il logo 2023 preso dal repository del sito di Sophia. Per i Focolari c'è il logo della *Focolare Foundation* (il Movimento in Gran Bretagna), trovato su Drive: verificare con il team di Birmingham se usare questo o il logo internazionale del Movimento.
 - [ ] Quando tutto è confermato, togliere la fascia “Draft” in cima e il tag `noindex`.
 
 ## Prossime aggiunte possibili

@@ -248,6 +248,23 @@
   footer .wrap{border-top:1px solid rgba(231,215,178,.18);padding-top:40px}
   footer b{font-size:26px;font-style:italic}
 
+
+  /* partners */
+  .partners{background:#fff;border-bottom:1px solid var(--rule);padding:34px 0}
+  .partners .wrap{display:flex;align-items:center;justify-content:center;gap:56px;flex-wrap:wrap}
+  .partners .label{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);display:flex;align-items:center;gap:12px}
+  .partners .label::after{content:"";width:26px;height:1px;background:var(--gold)}
+  .partners a{display:block;opacity:.92;transition:opacity .25s}
+  .partners a:hover{opacity:1}
+  .partners img{display:block;height:auto}
+  .partners .sophia{width:210px}
+  .partners .focolare{width:96px}
+  .partners .sep{width:1px;height:58px;background:var(--rule)}
+  footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+  @media(max-width:860px){footer .wrap{grid-template-columns:1fr}}
+  footer .logos{display:flex;align-items:center;gap:28px;margin-top:22px}
+  footer .logos img{display:block;opacity:.85}
+  @media(max-width:600px){.partners .wrap{gap:28px}.partners .sep{display:none}.partners .label{width:100%;justify-content:center}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -286,6 +303,15 @@
     <a class="cta" href="#week">Discover the week</a>
   </div>
 </header>
+
+<div class="partners">
+  <div class="wrap">
+    <span class="label">Promoted by</span>
+    <a href="https://www.sophiauniversity.org" target="_blank" rel="noopener"><img class="sophia" src="assets/logo-sophia.png" alt="Sophia University Institute"></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="https://www.focolare.org" target="_blank" rel="noopener"><img class="focolare" src="assets/logo-focolare.png" alt="Focolare Movement (Focolare Foundation, Great Britain)"></a>
+  </div>
+</div>
 
 <section id="week">
   <div class="wrap grid2">
@@ -481,7 +507,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>Chiara Lubich · Templeton 50</b>Birmingham, July 2027<br>Summer School · One World, One Home · Frontiers of Unity</div>
+    <div><b>Chiara Lubich · Templeton 50</b>Birmingham, July 2027<br>Summer School · One World, One Home · Frontiers of Unity<div class="logos"><img src="assets/logo-sophia-white.png" alt="Sophia University Institute" width="150"><img src="assets/logo-focolare-white.png" alt="Focolare Movement" width="64"></div></div>
     <div>Academic day · Organizing Secretariat<br>Dr Niccolò Covoni · Sophia University Institute<br><a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a></div>
     <div>Sophia University Institute<br>Via San Vito 28, 50064 Figline e Incisa Valdarno (FI)<br><a href="https://www.sophiauniversity.org">sophiauniversity.org</a></div>
   </div>
