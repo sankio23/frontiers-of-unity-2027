@@ -1,6 +1,10 @@
-# Frontiers of Unity — bozza del sito
+# Chiara Lubich · Templeton 50 — bozza del sito
 
-Bozza del sito della giornata accademica **Frontiers of Unity: Chiara Lubich and the Progress of Religion, 1977–2027** (lunedì 26 luglio 2027, Newman University, Birmingham).
+Bozza del sito dell'intera settimana di Birmingham (luglio 2027) per il cinquantenario del Premio Templeton a Chiara Lubich:
+
+1. **Summer school per giovani**: la settimana prima. Date, sede e programma ancora da definire.
+2. **One World, One Home**: festa pubblica, domenica 25 luglio, University of Birmingham.
+3. **Frontiers of Unity: Chiara Lubich and the Progress of Religion, 1977–2027**: giornata accademica, lunedì 26 luglio, Newman University.
 
 Il sito è una pagina statica (`index.html`, CSS incorporato, font da Google Fonts) e non va compilato. Per vederlo in locale basta aprire il file nel browser. Per pubblicarlo: Settings → Pages → Deploy from branch → `main` / root.
 
@@ -8,6 +12,8 @@ Il sito è una pagina statica (`index.html`, CSS incorporato, font da Google Fon
 
 | Sezione | Fonte (Drive → Templeton Conference) |
 |---|---|
+| One World, One Home | Riunione CS 15/09/2026 (trascrizione): presentazione di Pat Whitney e Marigia |
+| Summer School | Nessun documento: solo il segnaposto "details to follow" |
 | The Day, Themes, Outcome | `01 Concept Note` → Concept Note short rev. 3 (22.09.2026) |
 | Programme | `Allegati comuni` → Templeton 2027 – Draft Programme |
 | Call for Papers | `Claude outputs` → Templeton 2027 – Call for Papers – DRAFT |
@@ -16,6 +22,10 @@ Il sito è una pagina statica (`index.html`, CSS incorporato, font da Google Fon
 Sul sito non ci sono il tracker, i nomi dei relatori invitati (nessuno è ancora confermato), le email del CS né le note interne.
 
 ## Da verificare prima di renderlo pubblico
+
+- [ ] **Summer school**: date, sede, destinatari (età? studenti?), programma, chi organizza e come ci si iscrive. Nel sito c'è solo un segnaposto.
+- [ ] **One World, One Home**: programma, orari, iscrizioni e un testo da far approvare al team di Birmingham. Va deciso se la sera del 25 ci sarà il momento pubblico con i leader religiosi.
+- [ ] **Titolo-ombrello** della settimana: nel sito c'è "Lubich · Templeton 50" / "One week in Birmingham", entrambi provvisori.
 
 - [ ] **Titolo**: deve vederlo e approvarlo Callan Slipper prima della diffusione.
 - [ ] **Formato delle sessioni**: keynote + paper oppure sessioni al mattino e tavola rotonda al pomeriggio. Si decide alla riunione del CS del **21 dicembre, ore 15** (era prevista per il 14/12).

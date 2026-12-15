@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Frontiers of Unity · Chiara Lubich and the Progress of Religion, 1977–2027</title>
-<meta name="description" content="Academic day, Monday 26 July 2027, Newman University, Birmingham. Fifty years since the Templeton Prize awarded to Chiara Lubich.">
+<title>Chiara Lubich · Templeton Prize 1977–2027 · Birmingham, July 2027</title>
+<meta name="description" content="Birmingham, July 2027: a summer school for young people, the public celebration One World, One Home and the academic day Frontiers of Unity, fifty years after the Templeton Prize awarded to Chiara Lubich.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -108,6 +108,19 @@
   .people span{font-size:15px;color:var(--ink-soft)}
   @media(max-width:860px){.people{grid-template-columns:1fr 1fr}}
 
+  /* week */
+  .week{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;border:1px solid var(--rule);background:var(--paper)}
+  .week a{display:block;padding:34px 30px 30px;text-decoration:none;color:inherit;border-right:1px solid var(--rule);transition:background .2s}
+  .week a:last-child{border-right:0}
+  .week a:hover{background:#fff}
+  .week .when{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .week h3{font-size:30px;margin:14px 0 6px}
+  .week .where{font-size:15px;color:var(--ink-soft);margin-bottom:14px}
+  .week p{font-size:16.5px;color:var(--ink-soft);margin:0 0 16px}
+  .week .more{font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+  @media(max-width:860px){.week{grid-template-columns:1fr}.week a{border-right:0;border-bottom:1px solid var(--rule)}}
+  .tbc{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;background:var(--gold-soft);color:var(--navy);padding:6px 9px;border-radius:2px;vertical-align:middle;margin-left:8px}
+  .part{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px}
   footer{background:var(--navy);color:#cfc6b4;padding:60px 0 50px;font-size:15px}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
   footer b{color:#fff;font:600 22px/1.2 var(--display);display:block;margin-bottom:6px}
@@ -116,15 +129,16 @@
 </head>
 <body>
 
-<div class="draft">Draft for internal review · Not for circulation · Title and programme subject to Scientific Committee approval</div>
+<div class="draft">Draft for internal review · Not for circulation · Titles, dates and programmes subject to confirmation</div>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Frontiers of Unity</a>
+    <a class="brand" href="#top">Lubich · Templeton 50</a>
     <ul>
-      <li><a href="#about">The Day</a></li>
-      <li><a href="#themes">Themes</a></li>
-      <li><a href="#programme">Programme</a></li>
+      <li><a href="#week">The Week</a></li>
+      <li><a href="#summer-school">Summer School</a></li>
+      <li><a href="#one-world">One World, One Home</a></li>
+      <li><a href="#academic-day">Academic Day</a></li>
       <li><a href="#cfp">Call for Papers</a></li>
       <li><a href="#committee">Committee</a></li>
     </ul>
@@ -134,44 +148,110 @@
 <header class="hero" id="top">
   <div class="years" aria-hidden="true">1977 · 2027</div>
   <div class="wrap">
-    <div class="eyebrow">Academic Day · Fiftieth anniversary of the Templeton Prize to Chiara Lubich</div>
-    <h1>Frontiers of Unity</h1>
-    <p class="subtitle">Chiara Lubich and the Progress of Religion, 1977–2027</p>
+    <div class="eyebrow">Fifty years since the Templeton Prize to Chiara Lubich</div>
+    <h1>One week in Birmingham</h1>
+    <p class="subtitle">A summer school for young people, a public celebration and an academic day, July 2027</p>
     <div class="facts">
-      <div><span>Date</span>Monday, 26 July 2027</div>
-      <div><span>Venue</span>Newman University, Birmingham (UK)</div>
-      <div><span>Organised by</span>Sophia University Institute<br>with partners in Birmingham</div>
+      <div><span>The week before</span>Summer School<br>for young people</div>
+      <div><span>Sunday 25 July</span>One World, One Home<br>University of Birmingham</div>
+      <div><span>Monday 26 July</span>Frontiers of Unity<br>Newman University</div>
     </div>
-    <a class="cta" href="#cfp">Call for papers · deadline 15 March 2027</a>
+    <a class="cta" href="#week">Discover the week</a>
   </div>
 </header>
 
-<section id="about">
+<section id="week">
   <div class="wrap grid2">
     <div>
-      <div class="kicker">The Day</div>
-      <h2>Fifty years on, where have we arrived?</h2>
+      <div class="kicker">1977 · 2027</div>
+      <h2>Why Birmingham, why now</h2>
     </div>
     <div class="narrow">
-      <p class="lead">In 1977 Chiara Lubich received the Templeton Prize “for the progress of religion”. The award brought her onto the international stage, and the Focolare Movement dates its interreligious commitment from that occasion.</p>
-      <p>A little more than a decade after <em>Nostra aetate</em>, that commitment unfolded over five decades: with Mahayana Buddhists in Japan and Theravada monks and lay people in Thailand, with Jews in Argentina, with African-American Muslims in North America and, shortly before Lubich’s death, with Hindus in India. From it grew a recognisable practice of dialogue, of life, of religious experience, of collaboration and, finally, of scholarly reflection.</p>
-      <p>Taking the 1977 address as its point of departure, the day asks what fifty years of practice have produced, and what that trajectory has to say to the questions that press most urgently today. Its purpose is cultural and intellectual before it is celebratory. It is conceived neither as a commemoration nor as an occasion of the Movement for the Movement, but as an invitation to think with Lubich’s work, addressed first of all to scholars who do not yet know it.</p>
-      <p>The anniversary also falls at a moment when the conciliar trajectory is itself under review. In September 2026 three Dicasteries of the Holy See published <em>A Journey of Hope: Sixty Years of Interreligious Dialogue and Fraternity in the Light of the Conciliar Declaration “Nostra Aetate”</em>. A documented account of fifty years of practice is one contribution such a reading can use.</p>
+      <p class="lead">In 1977 Chiara Lubich received the Templeton Prize “for the progress of religion”. Those who came to thank her first, after her address, were people of other faiths, and the Focolare Movement dates its interreligious commitment from that occasion.</p>
+      <p>Fifty years on, the Focolare communities in Britain, Sophia University Institute and partners in Birmingham mark the anniversary with a week in three parts, preceded by local initiatives in cities across the United Kingdom. Each part speaks to a different audience: young people, the wider public, and scholars. Together they look back at what has grown from that address and ask what it has to say today.</p>
     </div>
   </div>
   <div class="wrap">
+    <div class="week">
+      <a href="#summer-school">
+        <div class="when">The week before · July 2027</div>
+        <h3>Summer School</h3>
+        <div class="where">For young people · venue to be announced</div>
+        <p>A summer school for young people opens the anniversary week. Programme and applications to follow.</p>
+        <span class="more">Details soon →</span>
+      </a>
+      <a href="#one-world">
+        <div class="when">Sunday 25 July 2027</div>
+        <h3>One World, One Home</h3>
+        <div class="where">University of Birmingham</div>
+        <p>A public celebration, artistic and festive, taking Lubich’s 1977 address as its starting point: our relationships with our neighbours, of every faith and none.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a href="#academic-day">
+        <div class="when">Monday 26 July 2027</div>
+        <h3>Frontiers of Unity</h3>
+        <div class="where">Newman University, Birmingham</div>
+        <p>An academic day on Chiara Lubich and the progress of religion, 1977–2027, with a call for papers for early-career researchers.</p>
+        <span class="more">Programme and call →</span>
+      </a>
+    </div>
     <div class="timeline">
       <div><b>1965</b><small><em>Nostra aetate</em> closes the Second Vatican Council’s reflection on other religions.</small></div>
       <div><b>1977</b><small>Chiara Lubich receives the Templeton Prize “for the progress of religion”.</small></div>
       <div><b>2026</b><small>Holy See publishes <em>A Journey of Hope</em> on sixty years of interreligious dialogue.</small></div>
-      <div><b>2027</b><small>Academic day in Birmingham, 26 July, following the public celebration of 25 July.</small></div>
+      <div><b>2027</b><small>Anniversary week in Birmingham, July.</small></div>
     </div>
   </div>
 </section>
 
-<section id="themes" class="alt">
+<section id="summer-school" class="alt">
+  <div class="wrap grid2">
+    <div>
+      <div class="part">Part one · the week before</div>
+      <h2>Summer School <span class="tbc">Details to follow</span></h2>
+    </div>
+    <div class="narrow">
+      <p class="lead">The anniversary week opens with a summer school for young people in the days before the celebration.</p>
+      <p>Dates, venue, programme and how to apply will be published here. Participants will be able to join the public celebration on Sunday and to attend the academic day on Monday.</p>
+    </div>
+  </div>
+</section>
+
+<section id="one-world">
+  <div class="wrap grid2">
+    <div>
+      <div class="part">Part two · Sunday 25 July</div>
+      <h2>One World, One Home</h2>
+    </div>
+    <div class="narrow">
+      <p class="lead">A public celebration at the University of Birmingham, open to all: a look back at 1977 and a look at what is happening today.</p>
+      <p>The celebration takes Chiara Lubich’s Templeton address as its starting point and centres on our relationships with our neighbours, whoever they are, of every religion and none. It is prepared by the Focolare communities in Britain together with friends of different faiths in Birmingham, a city where interreligious friendship is part of everyday life.</p>
+      <p>The day will have a festive and artistic character, and its audience will be mixed, with guests expected from across Britain and Western Europe. Programme and registration will follow.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="academic-day" class="alt">
+  <div class="wrap grid2">
+    <div>
+      <div class="part">Part three · Monday 26 July</div>
+      <h2>Frontiers of Unity</h2>
+      <p style="font:italic 500 22px/1.3 var(--display);color:var(--ink-soft);margin-top:12px">Chiara Lubich and the Progress of Religion, 1977–2027</p>
+      <p style="font-size:15px;color:var(--ink-soft)">Academic day<br>Newman University, Birmingham</p>
+    </div>
+    <div class="narrow">
+      <p class="lead">Fifty years on, where have we arrived? Taking the 1977 address as its point of departure, the academic day asks what five decades of interreligious practice have produced.</p>
+      <p>A little more than a decade after <em>Nostra aetate</em>, that commitment unfolded over five decades: with Mahayana Buddhists in Japan and Theravada monks and lay people in Thailand, with Jews in Argentina, with African-American Muslims in North America and, shortly before Lubich’s death, with Hindus in India. From it grew a recognisable practice of dialogue, of life, of religious experience, of collaboration and, finally, of scholarly reflection.</p>
+      <p>The day asks what that trajectory has to say to the questions that press most urgently today. Its purpose is cultural and intellectual before it is celebratory. It is conceived neither as a commemoration nor as an occasion of the Movement for the Movement, but as an invitation to think with Lubich’s work, addressed first of all to scholars who do not yet know it.</p>
+      <p>The anniversary also falls at a moment when the conciliar trajectory is itself under review. In September 2026 three Dicasteries of the Holy See published <em>A Journey of Hope: Sixty Years of Interreligious Dialogue and Fraternity in the Light of the Conciliar Declaration “Nostra Aetate”</em>. A documented account of fifty years of practice is one contribution such a reading can use.</p>
+    </div>
+  </div>
+</section>
+
+<section id="themes">
   <div class="wrap">
-    <div class="kicker">Three lines of enquiry</div>
+    <div class="kicker">Academic day · three lines of enquiry</div>
     <h2>Themes of the day</h2>
     <div class="themes">
       <div class="theme">
@@ -193,9 +273,9 @@
   </div>
 </section>
 
-<section id="programme">
+<section id="programme" class="alt">
   <div class="wrap">
-    <div class="kicker">Draft programme</div>
+    <div class="kicker">Academic day · draft programme</div>
     <h2>Monday, 26 July 2027</h2>
     <p style="max-width:720px;color:var(--ink-soft)">Each of the three sessions opens with a longer contribution (30 minutes), followed by papers of 20 minutes and discussion. Speakers will be announced once confirmed. The day follows the public celebration <em>One World, One Home</em> at the University of Birmingham on Sunday, 25 July 2027.</p>
     <div class="prog">
@@ -208,16 +288,16 @@
       <div class="row"><time>14:30</time><div><h4>Session 3 · “For the progress of religion”</h4><div class="fmt">Keynote 30′ · papers 20′ · discussion</div><p>Religion’s return to the public sphere and the frontiers of unity it opens today.</p></div></div>
       <div class="row break"><time>16:15</time><div><h4>Coffee break</h4></div></div>
       <div class="row"><time>16:30</time><div><h4>Session 4 · Early-career researchers</h4><div class="fmt">Papers selected through the call · 15′ each · discussion</div></div></div>
-      <div class="row"><time>17:30</time><div><h4>Closing remarks and next steps</h4><p>The collective volume; a summer school in 2028.</p></div></div>
+      <div class="row"><time>17:30</time><div><h4>Closing remarks and next steps</h4><p>The collective volume and next steps.</p></div></div>
       <div class="row break"><time>18:00</time><div><h4>End of the academic day</h4></div></div>
     </div>
     <p class="note">Timings are indicative. Part of the day will be open to a wider audience and made available online.</p>
   </div>
 </section>
 
-<section id="cfp" class="alt">
+<section id="cfp">
   <div class="wrap">
-    <div class="kicker">Early-career researchers</div>
+    <div class="kicker">Academic day · early-career researchers</div>
     <h2>Call for Papers</h2>
     <div class="cfp" style="margin-top:34px">
       <div>
@@ -246,10 +326,10 @@
   </div>
 </section>
 
-<section id="committee">
+<section id="committee" class="alt">
   <div class="wrap">
-    <div class="kicker">Scientific Committee</div>
-    <h2>Committee</h2>
+    <div class="kicker">Academic day</div>
+    <h2>Scientific Committee</h2>
     <div class="people">
       <div><b>Roberto Catalano</b><span>Sophia University Institute</span></div>
       <div><b>Marco Sanchioni</b><span>Sophia University Institute</span></div>
@@ -265,7 +345,7 @@
       <div><div class="kicker">Outcome</div><h3>Beyond the day</h3></div>
       <div class="narrow">
         <p>The day is conceived as part of a longer project. It will lead to a <strong>collective volume</strong> organised around its three lines of enquiry, open to essays by authors invited precisely because they bring an outside perspective on Lubich’s work, and supported by Sophia University Institute.</p>
-        <p>It is also meant to bring <strong>younger scholars</strong> into the field. A summer school in 2028 is under consideration as a continuation. The day is open to co-organisation with universities and research centres working on religion, dialogue and international affairs.</p>
+        <p>It is also meant to bring <strong>younger scholars</strong> into the field. The day is open to co-organisation with universities and research centres working on religion, dialogue and international affairs.</p>
       </div>
     </div>
   </div>
@@ -273,8 +353,8 @@
 
 <footer>
   <div class="wrap">
-    <div><b>Frontiers of Unity</b>Newman University, Birmingham · 26 July 2027</div>
-    <div>Organizing Secretariat<br>Dr Niccolò Covoni · Sophia University Institute<br><a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a></div>
+    <div><b>Chiara Lubich · Templeton 50</b>Birmingham, July 2027<br>Summer School · One World, One Home · Frontiers of Unity</div>
+    <div>Academic day · Organizing Secretariat<br>Dr Niccolò Covoni · Sophia University Institute<br><a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a></div>
     <div>Sophia University Institute<br>Via San Vito 28, 50064 Figline e Incisa Valdarno (FI)<br><a href="https://www.sophiauniversity.org">sophiauniversity.org</a></div>
   </div>
 </footer>
