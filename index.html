@@ -38,8 +38,22 @@
 
   /* hero */
   header.hero{background:var(--navy);color:#f4efe4;position:relative;overflow:hidden}
-  header.hero .wrap{padding:110px 28px 96px;position:relative;z-index:1}
-  .years{position:absolute;right:-30px;bottom:-60px;font:500 300px/0.8 var(--display);color:rgba(176,138,62,.11);letter-spacing:-.02em;pointer-events:none;user-select:none;white-space:nowrap}
+  header.hero .wrap{padding:110px 28px 96px;position:relative;z-index:2}
+  .years{position:absolute;z-index:1;right:-30px;bottom:-60px;font:500 300px/0.8 var(--display);color:rgba(176,138,62,.11);letter-spacing:-.02em;pointer-events:none;user-select:none;white-space:nowrap}
+  /* hero photo */
+  header.hero .ambient{position:absolute;inset:0;background:url("assets/lubich-1977-blur.jpg") 75% 30%/cover no-repeat;opacity:.28;filter:saturate(.8)}
+  header.hero .portrait{position:absolute;top:0;right:0;bottom:0;width:min(58%,760px);background:url("assets/lubich-1977-duotone.jpg") 30% 22%/cover no-repeat;
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 30%,#000 62%),linear-gradient(to top,transparent 0%,#000 28%);
+    -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 30%,#000 62%),linear-gradient(to top,transparent 0%,#000 28%);mask-composite:intersect;
+    opacity:.9;animation:breathe 22s ease-in-out infinite alternate}
+  header.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(20,36,61,.92) 34%,rgba(20,36,61,.35) 62%,rgba(20,36,61,.15) 100%);pointer-events:none}
+  header.hero .credit{position:absolute;right:28px;bottom:18px;z-index:2;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(231,215,178,.7)}
+  @keyframes breathe{from{transform:scale(1)}to{transform:scale(1.04)}}
+  @media(prefers-reduced-motion:reduce){header.hero .portrait{animation:none}}
+  @media(max-width:860px){
+    header.hero .portrait{width:100%;opacity:.45;background-position:60% 18%;-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 45%);mask-image:linear-gradient(to top,transparent 0%,#000 45%)}
+    header.hero::after{background:linear-gradient(180deg,rgba(20,36,61,.55) 0%,rgba(20,36,61,.88) 45%,var(--navy) 100%)}
+  }
   .eyebrow{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
   h1{font:500 clamp(48px,8vw,92px)/0.98 var(--display);margin:22px 0 18px;letter-spacing:-.01em}
   .subtitle{font:italic 500 clamp(22px,3vw,32px)/1.25 var(--display);color:#e9e1cf;max-width:760px;margin:0}
@@ -146,7 +160,9 @@
 </nav>
 
 <header class="hero" id="top">
-  <div class="years" aria-hidden="true">1977 · 2027</div>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="portrait" role="img" aria-label="Chiara Lubich in 1977"></div>
+  <div class="credit">Chiara Lubich, 1977</div>
   <div class="wrap">
     <div class="eyebrow">Fifty years since the Templeton Prize to Chiara Lubich</div>
     <h1>One week in Birmingham</h1>

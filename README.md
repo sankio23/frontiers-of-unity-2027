@@ -35,6 +35,7 @@ Sul sito non ci sono il tracker, i nomi dei relatori invitati (nessuno è ancora
 - [ ] **Partner di Birmingham e co-organizzatori** (Fabio): loghi e nomi quando ci sono.
 - [ ] **Festa del 25 luglio** (*One World, One Home*, University of Birmingham): titolo e link vanno coordinati con il team locale (Pat Whitney, Marigia, Fabio Mazzeo).
 - [ ] **Grafica**: la palette è provvisoria. Il team di Birmingham potrebbe avere già un'identità visiva per la festa.
+- [ ] **Foto di Chiara Lubich (1977)** nell'apertura, in `assets/`: verificare diritti e credito fotografico (es. archivio Centro Chiara Lubich) e aggiungere la dicitura corretta al posto di "Chiara Lubich, 1977".
 - [ ] Quando tutto è confermato, togliere la fascia “Draft” in cima e il tag `noindex`.
 
 ## Prossime aggiunte possibili
