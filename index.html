@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontiers of Unity · Chiara Lubich and the Progress of Religion, 1977–2027</title>
+<meta name="description" content="Academic day, Monday 26 July 2027, Newman University, Birmingham. Fifty years since the Templeton Prize awarded to Chiara Lubich.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2433; --ink-soft:#4a5568; --paper:#faf7f1; --paper-2:#f1ece2;
+    --navy:#14243d; --gold:#b08a3e; --gold-soft:#e7d7b2; --rule:#ddd4c3;
+    --serif:"Source Serif 4", Georgia, serif;
+    --display:"Cormorant Garamond", Georgia, serif;
+    --sans:"Inter", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+  a{color:var(--navy);text-decoration-color:var(--gold);text-underline-offset:3px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  .narrow{max-width:720px}
+
+  /* draft banner */
+  .draft{background:var(--gold);color:#fff;font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:9px 12px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(250,247,241,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:20px}
+  nav .brand{font:600 20px/1 var(--display);color:var(--navy);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+  nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+  nav ul a{font:500 13px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none}
+  nav ul a:hover{color:var(--navy)}
+  @media(max-width:860px){nav ul{display:none}}
+
+  /* hero */
+  header.hero{background:var(--navy);color:#f4efe4;position:relative;overflow:hidden}
+  header.hero .wrap{padding:110px 28px 96px;position:relative;z-index:1}
+  .years{position:absolute;right:-30px;bottom:-60px;font:500 300px/0.8 var(--display);color:rgba(176,138,62,.11);letter-spacing:-.02em;pointer-events:none;user-select:none;white-space:nowrap}
+  .eyebrow{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
+  h1{font:500 clamp(48px,8vw,92px)/0.98 var(--display);margin:22px 0 18px;letter-spacing:-.01em}
+  .subtitle{font:italic 500 clamp(22px,3vw,32px)/1.25 var(--display);color:#e9e1cf;max-width:760px;margin:0}
+  .facts{display:flex;flex-wrap:wrap;gap:14px 42px;margin-top:46px;padding-top:28px;border-top:1px solid rgba(231,215,178,.25)}
+  .facts div{font:400 16px/1.4 var(--serif)}
+  .facts span{display:block;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .cta{display:inline-block;margin-top:40px;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--gold-soft);padding:15px 22px;text-decoration:none;border-radius:2px}
+  .cta:hover{background:#fff}
+
+  /* sections */
+  section{padding:92px 0;border-bottom:1px solid var(--rule)}
+  section.alt{background:var(--paper-2)}
+  h2{font:500 clamp(34px,4.4vw,50px)/1.05 var(--display);color:var(--navy);margin:0 0 10px}
+  .kicker{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  h3{font:600 26px/1.2 var(--display);color:var(--navy);margin:0 0 10px}
+  p{margin:0 0 1.1em}
+  .lead{font-size:21px;line-height:1.6;color:var(--ink)}
+  blockquote{margin:34px 0;padding:6px 0 6px 26px;border-left:3px solid var(--gold);font:italic 500 26px/1.35 var(--display);color:var(--navy)}
+  blockquote cite{display:block;margin-top:10px;font:normal 600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+
+  /* two col */
+  .grid2{display:grid;grid-template-columns:260px 1fr;gap:56px}
+  @media(max-width:860px){.grid2{grid-template-columns:1fr;gap:20px}}
+
+  /* timeline */
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:2px solid var(--navy)}
+  .timeline div{padding:22px 22px 0 0;position:relative}
+  .timeline div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--navy)}
+  .timeline b{display:block;font:600 30px/1 var(--display);color:var(--navy);margin:8px 0 8px}
+  .timeline small{font-size:15px;color:var(--ink-soft);line-height:1.5;display:block}
+  @media(max-width:860px){.timeline{grid-template-columns:1fr 1fr;row-gap:28px}}
+
+  /* themes */
+  .themes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:46px}
+  .theme{background:var(--paper);border:1px solid var(--rule);padding:32px 28px 26px;position:relative}
+  .theme .n{font:500 64px/1 var(--display);color:var(--gold-soft);position:absolute;top:14px;right:20px}
+  .theme p{font-size:16.5px;color:var(--ink-soft)}
+  @media(max-width:860px){.themes{grid-template-columns:1fr}}
+
+  /* programme */
+  .prog{margin-top:40px;border-top:1px solid var(--rule)}
+  .row{display:grid;grid-template-columns:110px 1fr;gap:28px;padding:22px 0;border-bottom:1px solid var(--rule)}
+  .row time{font:600 15px/1.6 var(--sans);color:var(--gold);letter-spacing:.04em}
+  .row h4{font:600 22px/1.25 var(--display);color:var(--navy);margin:0 0 4px}
+  .row .fmt{font:500 12px/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+  .row p{font-size:16.5px;color:var(--ink-soft);margin:0}
+  .row.break h4{font:italic 500 19px/1.4 var(--display);color:var(--ink-soft)}
+  .note{font-size:15px;color:var(--ink-soft);font-style:italic;margin-top:22px}
+
+  /* CfP */
+  .cfp{display:grid;grid-template-columns:1.4fr 1fr;gap:56px}
+  .cfp ul{padding-left:20px;margin:0 0 1.2em}
+  .cfp li{margin-bottom:8px}
+  .card{background:var(--navy);color:#efe9dc;padding:34px 30px}
+  .card h3{color:#fff}
+  .card dl{margin:0}
+  .card dt{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:20px}
+  .card dd{margin:6px 0 0;font-size:17px}
+  .card a{color:#fff}
+  @media(max-width:860px){.cfp{grid-template-columns:1fr}}
+
+  /* committee */
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--rule)}
+  .people div{padding:20px 20px 20px 0;border-bottom:1px solid var(--rule)}
+  .people b{display:block;font:600 21px/1.25 var(--display);color:var(--navy)}
+  .people span{font-size:15px;color:var(--ink-soft)}
+  @media(max-width:860px){.people{grid-template-columns:1fr 1fr}}
+
+  footer{background:var(--navy);color:#cfc6b4;padding:60px 0 50px;font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+  footer b{color:#fff;font:600 22px/1.2 var(--display);display:block;margin-bottom:6px}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<div class="draft">Draft for internal review · Not for circulation · Title and programme subject to Scientific Committee approval</div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Frontiers of Unity</a>
+    <ul>
+      <li><a href="#about">The Day</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#programme">Programme</a></li>
+      <li><a href="#cfp">Call for Papers</a></li>
+      <li><a href="#committee">Committee</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="years" aria-hidden="true">1977 · 2027</div>
+  <div class="wrap">
+    <div class="eyebrow">Academic Day · Fiftieth anniversary of the Templeton Prize to Chiara Lubich</div>
+    <h1>Frontiers of Unity</h1>
+    <p class="subtitle">Chiara Lubich and the Progress of Religion, 1977–2027</p>
+    <div class="facts">
+      <div><span>Date</span>Monday, 26 July 2027</div>
+      <div><span>Venue</span>Newman University, Birmingham (UK)</div>
+      <div><span>Organised by</span>Sophia University Institute<br>with partners in Birmingham</div>
+    </div>
+    <a class="cta" href="#cfp">Call for papers · deadline 15 March 2027</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap grid2">
+    <div>
+      <div class="kicker">The Day</div>
+      <h2>Fifty years on, where have we arrived?</h2>
+    </div>
+    <div class="narrow">
+      <p class="lead">In 1977 Chiara Lubich received the Templeton Prize “for the progress of religion”. The award brought her onto the international stage, and the Focolare Movement dates its interreligious commitment from that occasion.</p>
+      <p>A little more than a decade after <em>Nostra aetate</em>, that commitment unfolded over five decades: with Mahayana Buddhists in Japan and Theravada monks and lay people in Thailand, with Jews in Argentina, with African-American Muslims in North America and, shortly before Lubich’s death, with Hindus in India. From it grew a recognisable practice of dialogue, of life, of religious experience, of collaboration and, finally, of scholarly reflection.</p>
+      <p>Taking the 1977 address as its point of departure, the day asks what fifty years of practice have produced, and what that trajectory has to say to the questions that press most urgently today. Its purpose is cultural and intellectual before it is celebratory. It is conceived neither as a commemoration nor as an occasion of the Movement for the Movement, but as an invitation to think with Lubich’s work, addressed first of all to scholars who do not yet know it.</p>
+      <p>The anniversary also falls at a moment when the conciliar trajectory is itself under review. In September 2026 three Dicasteries of the Holy See published <em>A Journey of Hope: Sixty Years of Interreligious Dialogue and Fraternity in the Light of the Conciliar Declaration “Nostra Aetate”</em>. A documented account of fifty years of practice is one contribution such a reading can use.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="timeline">
+      <div><b>1965</b><small><em>Nostra aetate</em> closes the Second Vatican Council’s reflection on other religions.</small></div>
+      <div><b>1977</b><small>Chiara Lubich receives the Templeton Prize “for the progress of religion”.</small></div>
+      <div><b>2026</b><small>Holy See publishes <em>A Journey of Hope</em> on sixty years of interreligious dialogue.</small></div>
+      <div><b>2027</b><small>Academic day in Birmingham, 26 July, following the public celebration of 25 July.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="themes" class="alt">
+  <div class="wrap">
+    <div class="kicker">Three lines of enquiry</div>
+    <h2>Themes of the day</h2>
+    <div class="themes">
+      <div class="theme">
+        <div class="n">I</div>
+        <h3>The 1977 address and the balance of the dialogues</h3>
+        <p>The text, context and theological dimension of Lubich’s Templeton address. A balance of the dialogue as it developed with Judaism, Islam, Hinduism, Buddhism, the Sikh tradition and others: what the encounters produced, and what took root and endured.</p>
+      </div>
+      <div class="theme">
+        <div class="n">II</div>
+        <h3>The social and political role of dialogue today</h3>
+        <p>Religious actors in diplomacy, conflict prevention and multilateral institutions; citizenship and belonging in plural societies; reconciliation; cooperation across traditions on ecology. What, if anything, does fifty years of this experience offer these fields?</p>
+      </div>
+      <div class="theme">
+        <div class="n">III</div>
+        <h3>“For the progress of religion”</h3>
+        <p>The return of religion to the public sphere since the 1970s; movements of renewal across traditions; and what “progress in religion” has been taken to mean across half a century, as the Prize itself moved from honouring religious founders to honouring scientists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programme">
+  <div class="wrap">
+    <div class="kicker">Draft programme</div>
+    <h2>Monday, 26 July 2027</h2>
+    <p style="max-width:720px;color:var(--ink-soft)">Each of the three sessions opens with a longer contribution (30 minutes), followed by papers of 20 minutes and discussion. Speakers will be announced once confirmed. The day follows the public celebration <em>One World, One Home</em> at the University of Birmingham on Sunday, 25 July 2027.</p>
+    <div class="prog">
+      <div class="row break"><time>9:00</time><div><h4>Registration and coffee</h4></div></div>
+      <div class="row"><time>9:30</time><div><h4>Welcome and introduction</h4><p>Sophia University Institute and partners in Birmingham</p></div></div>
+      <div class="row"><time>9:45</time><div><h4>Session 1 · The 1977 address and the balance of the dialogues</h4><div class="fmt">Opening keynote 30′ · papers 20′ · discussion</div><p>Lubich’s Templeton address in its text and context; the experience of dialogue with each tradition.</p></div></div>
+      <div class="row break"><time>11:30</time><div><h4>Coffee break</h4></div></div>
+      <div class="row"><time>11:45</time><div><h4>Session 2 · The social and political role of dialogue today</h4><div class="fmt">Keynote 30′ · papers 20′ · discussion</div><p>Diplomacy, plural societies, reconciliation, ecology.</p></div></div>
+      <div class="row break"><time>13:30</time><div><h4>Lunch</h4></div></div>
+      <div class="row"><time>14:30</time><div><h4>Session 3 · “For the progress of religion”</h4><div class="fmt">Keynote 30′ · papers 20′ · discussion</div><p>Religion’s return to the public sphere and the frontiers of unity it opens today.</p></div></div>
+      <div class="row break"><time>16:15</time><div><h4>Coffee break</h4></div></div>
+      <div class="row"><time>16:30</time><div><h4>Session 4 · Early-career researchers</h4><div class="fmt">Papers selected through the call · 15′ each · discussion</div></div></div>
+      <div class="row"><time>17:30</time><div><h4>Closing remarks and next steps</h4><p>The collective volume; a summer school in 2028.</p></div></div>
+      <div class="row break"><time>18:00</time><div><h4>End of the academic day</h4></div></div>
+    </div>
+    <p class="note">Timings are indicative. Part of the day will be open to a wider audience and made available online.</p>
+  </div>
+</section>
+
+<section id="cfp" class="alt">
+  <div class="wrap">
+    <div class="kicker">Early-career researchers</div>
+    <h2>Call for Papers</h2>
+    <div class="cfp" style="margin-top:34px">
+      <div>
+        <p class="lead">The closing session is reserved for doctoral candidates and early-career researchers (within five years of the PhD).</p>
+        <p>Proposals are welcome from any discipline: theology and religious studies, history, political science and international relations, sociology, philosophy, peace and conflict studies. We expressly encourage researchers with no prior acquaintance with Lubich or the Focolare Movement. Proposals may address, among others:</p>
+        <ul>
+          <li>the 1977 address: its text, context and categories, read today;</li>
+          <li>the experience of dialogue with a particular tradition, and what endured;</li>
+          <li>religious actors in diplomacy, conflict prevention and multilateral institutions; citizenship and belonging in plural societies; reconciliation;</li>
+          <li>cooperation across traditions on ecology and the care of the environment;</li>
+          <li>“the progress of religion”: religion’s return to the public sphere and movements of renewal across traditions.</li>
+        </ul>
+        <p>Papers are 15 minutes. Selected authors will be invited to develop their contribution for the collective volume that follows the day. Participation is self-funded; a limited number of travel bursaries may become available, subject to funding.</p>
+      </div>
+      <aside class="card">
+        <h3>How to submit</h3>
+        <dl>
+          <dt>Send</dt><dd>Abstract (max 400 words), short bio (100 words), institutional affiliation</dd>
+          <dt>Deadline</dt><dd>15 March 2027</dd>
+          <dt>Notification</dt><dd>15 April 2027</dd>
+          <dt>To</dt><dd>Dr Niccolò Covoni, Organizing Secretariat<br><a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a></dd>
+          <dt>Reading pack</dt><dd>Concept note, Lubich’s 1977 address and a short selection of writings, on request</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="committee">
+  <div class="wrap">
+    <div class="kicker">Scientific Committee</div>
+    <h2>Committee</h2>
+    <div class="people">
+      <div><b>Roberto Catalano</b><span>Sophia University Institute</span></div>
+      <div><b>Marco Sanchioni</b><span>Sophia University Institute</span></div>
+      <div><b>Fabio Petito</b><span>University of Sussex</span></div>
+      <div><b>Michael Driessen</b><span>John Cabot University</span></div>
+      <div><b>Adnane Mokrani</b><span>Pontifical Gregorian University</span></div>
+      <div><b>Wolfgang Palaver</b><span>University of Innsbruck</span></div>
+      <div><b>Michel Bronzwaer</b><span>Tilburg University</span></div>
+      <div><b>Callan Slipper</b><span>&nbsp;</span></div>
+      <div><b>Nino Puglisi</b><span>&nbsp;</span></div>
+    </div>
+    <div class="grid2" style="margin-top:70px">
+      <div><div class="kicker">Outcome</div><h3>Beyond the day</h3></div>
+      <div class="narrow">
+        <p>The day is conceived as part of a longer project. It will lead to a <strong>collective volume</strong> organised around its three lines of enquiry, open to essays by authors invited precisely because they bring an outside perspective on Lubich’s work, and supported by Sophia University Institute.</p>
+        <p>It is also meant to bring <strong>younger scholars</strong> into the field. A summer school in 2028 is under consideration as a continuation. The day is open to co-organisation with universities and research centres working on religion, dialogue and international affairs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Frontiers of Unity</b>Newman University, Birmingham · 26 July 2027</div>
+    <div>Organizing Secretariat<br>Dr Niccolò Covoni · Sophia University Institute<br><a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a></div>
+    <div>Sophia University Institute<br>Via San Vito 28, 50064 Figline e Incisa Valdarno (FI)<br><a href="https://www.sophiauniversity.org">sophiauniversity.org</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
