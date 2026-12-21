@@ -265,6 +265,23 @@
   footer .logos{display:flex;align-items:center;gap:28px;margin-top:22px}
   footer .logos img{display:block;opacity:.85}
   @media(max-width:600px){.partners .wrap{gap:28px}.partners .sep{display:none}.partners .label{width:100%;justify-content:center}}
+
+  /* practical information */
+  .info{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+  .info .box{background:#fff;border:1px solid var(--rule);padding:34px 30px 28px;box-shadow:0 1px 2px rgba(20,36,61,.04)}
+  .info .box h3{font-size:25px;margin-bottom:14px}
+  .info .box p,.info .box li{font-size:16.5px;color:var(--ink-soft)}
+  .info address{font-style:normal;font-size:17px;line-height:1.55;color:var(--ink);margin:0 0 16px}
+  .info ul{list-style:none;padding:0;margin:0}
+  .info li{padding:0 0 14px;margin-bottom:14px;border-bottom:1px dotted var(--rule)}
+  .info li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+  .info li b{display:block;font:600 19px/1.3 var(--display);color:var(--navy);margin-bottom:4px}
+  .info .price{font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .info .box.wide{grid-column:span 2}
+  nav ul{gap:22px}
+  nav ul a{white-space:nowrap}
+  @media(max-width:1080px){nav ul{display:none}}
+  @media(max-width:860px){.info{grid-template-columns:1fr}.info .box.wide{grid-column:auto}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -281,6 +298,7 @@
       <li><a href="#one-world">One World, One Home</a></li>
       <li><a href="#academic-day">Academic Day</a></li>
       <li><a href="#cfp">Call for Papers</a></li>
+      <li><a href="#practical">Practical</a></li>
       <li><a href="#committee">Committee</a></li>
     </ul>
   </div>
@@ -480,7 +498,38 @@
   </div>
 </section>
 
-<section id="committee" class="alt">
+<section id="practical" class="alt">
+  <div class="wrap">
+    <div class="kicker">Academic day · useful information</div>
+    <h2>Practical information</h2>
+    <div class="info">
+      <div class="box">
+        <h3>Venue</h3>
+        <address>Birmingham Newman University<br>Genners Lane, Bartley Green<br>Birmingham B32 3NT</address>
+        <p><a href="https://newman.ac.uk/contact-us/maps-directions/" target="_blank" rel="noopener">Maps and directions →</a></p>
+      </div>
+      <div class="box wide">
+        <h3>Where to stay</h3>
+        <p>Newman University does not offer accommodation in July. Options nearby:</p>
+        <ul>
+          <li><b>Chamberlain Hall, University of Birmingham</b><span class="price">c. £65 / night</span><br>The Vale Village, Edgbaston, Birmingham B15 3SR. About 5 miles from Newman University (20 minutes by car, 45 by bus) and close to the University of Birmingham, venue of the Sunday celebration. Rooms are booked as a group: numbers must be confirmed eight weeks before the event, so please tell the Organizing Secretariat by the end of May 2027. <a href="https://conferences.bham.ac.uk/venues/chamberlain/" target="_blank" rel="noopener">Venue page →</a></li>
+          <li><b>Birmingham Central Backpackers</b><span class="price">c. £30 / night · dormitory</span><br>La Brea House, 61–65 Coventry Street, Birmingham B5 5NJ. About an hour by public transport to Newman University.</li>
+          <li><b>Other options</b>Hotels and apartments can be found on <a href="https://www.booking.com" target="_blank" rel="noopener">booking.com</a>.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Catering</h3>
+        <p>Catering on the day is provided by Newman University’s own catering service. Menu to be confirmed.</p>
+      </div>
+      <div class="box wide">
+        <h3>Invited speakers</h3>
+        <p>Travel and accommodation for invited speakers are arranged by the organisers. For anything else, write to the Organizing Secretariat: <a href="mailto:niccolocovoni@sophiauniversity.org">niccolocovoni@sophiauniversity.org</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="committee">
   <div class="wrap">
     <div class="kicker">Academic day</div>
     <h2>Scientific Committee</h2>
