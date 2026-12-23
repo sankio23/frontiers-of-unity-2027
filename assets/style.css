@@ -287,3 +287,7 @@
   .subnav a:hover{color:var(--navy)}
   .week a .more{color:var(--navy)}
   @media(max-width:860px){header.page .facts{grid-template-columns:1fr}}
+  .ctas{display:flex;flex-wrap:wrap;gap:14px 16px;margin-top:46px}
+  .ctas .cta{margin-top:0}
+  .cta.primary{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+  .cta.primary:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
