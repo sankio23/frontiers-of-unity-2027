@@ -6,7 +6,7 @@ Bozza del sito dell'intera settimana di Birmingham (luglio 2027) per il cinquant
 2. **One World, One Home**: festa pubblica, domenica 25 luglio, University of Birmingham.
 3. **Chiara Lubich and Fifty Years of Interreligious Dialogue, 1977–2027**: giornata accademica, lunedì 26 luglio, Birmingham Newman University.
 
-Il sito è statico e non va compilato: `index.html` (la settimana), `summer-school.html`, `one-world-one-home.html` e `academic-day.html` (programma, call, info pratiche, comitato), con lo stile comune in `assets/style.css` e i font da Google Fonts. Per vederlo in locale basta aprire il file nel browser. Per pubblicarlo: Settings → Pages → Deploy from branch → `main` / root.
+Il sito è statico e non va compilato: `index.html` (la settimana), `summer-school.html`, `one-world-one-home.html` e `academic-day.html` (programma, call, iscrizioni, comitato), `practical-information.html` (sedi, alloggi, contatti per tutta la settimana), con lo stile comune in `assets/style.css` e i font da Google Fonts. Per vederlo in locale basta aprire il file nel browser. Per pubblicarlo: Settings → Pages → Deploy from branch → `main` / root.
 
 ## Da dove viene il contenuto
 
